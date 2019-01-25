@@ -1,0 +1,3 @@
+Se trata de un joven explorador, hermano de Mario, que tiene que usar un arma, con diferentes tipos de disparo para eliminar gradualmente unas bolas que aparecen por toda la pantalla. Cuando el disparo del jugador impacta contra una bola, dicha burbuja se divide en dos burbujas de menor tamaño. Cuando las burbujas tienen el tamaño mínimo, si vuelven a ser disparadas, desaparecen.
+
+![ejemplo](https://github.com/finiestab01/dedin-juegoGraficosTiempoReal/blob/master/FernandoIniestaPangFinal/Sprites/Captura.PNG?raw=true)
