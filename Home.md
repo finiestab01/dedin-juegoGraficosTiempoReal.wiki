@@ -11,5 +11,5 @@
 <ul>
 <li><a href="https://github.com/finiestab01/dedin-juegoGraficosTiempoReal/wiki/Manual-de-usuario">Manual de usuario</a></li>
 <li><a href="https://github.com/finiestab01/dedin-juegoGraficosTiempoReal/wiki/Mejoras-propuestas">Mejoras Propuestas</a></li>
-<li><a href="https://github.com/finiestab01/PracticaBuscaminas-BASE18-19">Página web del autor</a></li>
+<li><a href="https://github.com/finiestab01/dedin-juegoGraficosTiempoReal">Página web del autor</a></li>
 </ul> 
